@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: geocommerce-recommendation-service
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/geocommerce
+    username: postgres
+    password: mysecretpassword
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  flyway:
+    enabled: true
+  task:
+    execution:
+      pool:
+        core-size: 2
+        max-size: 8
+        queue-capacity: 100
+  batch:
+    job:
+      enabled: false
+
